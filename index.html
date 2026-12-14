@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090711">
+<meta name="description" content="DJ JHONNY · DJ DC9. DJ crossover ecuatoriano. Música, animación y sonido para todo tipo de eventos.">
+<title>🔥🇪🇨 DJ JHONNY🇪🇨🔥 | DJ DC9</title>
+<style>
+:root{--gold:#e8c36a;--ink:#090711;--muted:#c9c4d2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:#fff;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.hero{
+  min-height:100vh;position:relative;display:flex;align-items:center;
+  justify-content:center;text-align:center;overflow:hidden;padding:32px 20px;
+  background:
+    radial-gradient(ellipse at 18% 25%,#263c85 0,transparent 34%),
+    radial-gradient(ellipse at 82% 18%,#70235e 0,transparent 32%),
+    radial-gradient(ellipse at 50% 90%,#68471e 0,transparent 35%),
+    linear-gradient(135deg,#05050a,#151020 55%,#05050a)
+}
+.hero:before,.hero:after{
+  content:"";position:absolute;width:2px;height:130%;
+  background:linear-gradient(transparent,#8e7bff,transparent);
+  filter:blur(2px);transform:rotate(28deg);opacity:.65
+}
+.hero:before{left:18%}
+.hero:after{right:20%;transform:rotate(-25deg);background:linear-gradient(transparent,#f4c76d,transparent)}
+.hero-inner{position:relative;z-index:1;max-width:900px}
+.eyebrow{letter-spacing:.35em;color:var(--gold);font-size:.8rem;text-transform:uppercase}
+.brand{
+  display:inline-block;position:relative;
+  font-size:clamp(3.2rem,11vw,7.8rem);line-height:.95;
+  margin:18px 0;font-weight:900;letter-spacing:.04em;
+  color:#ffe9a8;
+  background:linear-gradient(90deg,#fff4bd,#e8c36a,#fff,#a78bfa,#ff54c8,#ffe69a);
+  background-size:300% auto;background-clip:text;-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 3px 0 #7b581b,0 8px 24px #000,0 0 32px #8c6bff;
+  filter:drop-shadow(0 0 10px #f4c76d);
+  transform-style:preserve-3d;
+  animation:giroJhonny 8s linear infinite,lucesJhonny 4s ease-in-out infinite
+}
+.subbrand{font-size:1.15rem;letter-spacing:.45em;color:#fff}
+.tag{color:#e9e4f0;font-size:1.1rem;margin:28px 0}
+.btn{
+  display:inline-block;padding:14px 22px;border-radius:30px;
+  background:linear-gradient(110deg,#f6d98d,#b98736);
+  color:#171019;font-weight:800;margin:8px;box-shadow:0 8px 24px #0008
+}
+nav{
+  position:sticky;top:0;z-index:5;background:#090711ed;backdrop-filter:blur(12px);
+  display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:16px;
+  border-bottom:1px solid #ffffff18
+}
+nav a{font-size:.9rem;color:#eee}
+nav a:hover{color:var(--gold)}
+section{padding:76px 20px;max-width:1100px;margin:auto}
+.section-title{text-align:center;font-size:clamp(2rem,5vw,3rem);margin:0 0 14px}
+.gold{color:var(--gold)}
+.intro{text-align:center;color:var(--muted);max-width:720px;margin:0 auto 34px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.tile{background:linear-gradient(145deg,#191526,#100e18);border:1px solid #ffffff18;border-radius:18px;padding:26px;min-height:150px}
+.tile h3{margin:0 0 10px;color:var(--gold)}
+.tile p{color:var(--muted);line-height:1.6;margin:0}
+.banner{
+  background:linear-gradient(110deg,#19132a,#24172c 55%,#332315);
+  border-top:1px solid #ffffff1a;border-bottom:1px solid #ffffff1a;
+  text-align:center;max-width:none
+}
+.banner>div{max-width:1000px;margin:auto}
+.contact{text-align:center}
+.contact a:not(.btn){color:var(--gold);display:block;margin:12px;font-size:1.1rem;overflow-wrap:anywhere}
+.video-section{background:#080808;color:#fff;padding:55px 20px;text-align:center;max-width:none}
+.video-section h2{color:var(--gold);font-size:clamp(1.8rem,4vw,2.4rem)}
+.video-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.video-grid iframe{width:min(320px,100%);height:450px;border:0;border-radius:14px;background:#151515}
+.soundcloud-section{background:linear-gradient(140deg,#100d19,#24152a);text-align:center;max-width:none}
+.soundcloud-player{max-width:750px;margin:24px auto}
+.soundcloud-player iframe{width:100%;height:166px;border:0;border-radius:12px}
+.music-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px;margin:0 auto 28px}
+.music-tags span{padding:10px 15px;border:1px solid #a78bfa66;border-radius:24px;background:#120f20;color:#f5eaff;font-size:.9rem;box-shadow:0 0 16px #7c3aed22}
+.music-note{max-width:750px;margin:18px auto;color:#c9c4d2;line-height:1.6;font-size:.9rem}
+footer{text-align:center;padding:28px;color:#a8a2b0;border-top:1px solid #ffffff18;font-size:.85rem}
+@keyframes giroJhonny{
+  from{transform:perspective(900px) rotateY(0deg)}
+  to{transform:perspective(900px) rotateY(360deg)}
+}
+@keyframes lucesJhonny{
+  0%{background-position:0% 50%;filter:drop-shadow(0 0 8px #f4c76d)}
+  50%{background-position:100% 50%;filter:drop-shadow(0 0 25px #a855f7)}
+  100%{background-position:0% 50%;filter:drop-shadow(0 0 14px #ff42c8)}
+}
+@media(max-width:600px){
+  nav{gap:12px;padding:13px 8px}
+  nav a{font-size:.78rem}
+  .hero{min-height:88vh}
+  .video-grid iframe{height:430px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .brand{animation:none}
+}
+</style>
+</head>
+<body>
+<header class="hero" id="inicio">
+  <div class="hero-inner">
+    <div class="eyebrow">Música · Eventos · Animación</div>
+    <h1 class="brand">DJ JHONNY</h1>
+    <div class="subbrand">DJ DC9</div>
+    <p class="tag">La música que enciende tu evento 🇪🇨</p>
+    <a class="btn" href="#contacto">CONTRATACIONES</a>
+    <a class="btn" href="#estilos">DESCUBRE MI MÚSICA</a>
+  </div>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="#inicio">Inicio</a>
+  <a href="#sobre-mi">Sobre mí</a>
+  <a href="#estilos">Estilos</a>
+  <a href="#videos">Vídeos</a>
+  <a href="#soundcloud">Music Experience</a>
+  <a href="#eventos">Eventos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="sobre-mi">
+  <h2 class="section-title">Bienvenidos a <span class="gold">DJ JHONNY</span></h2>
+  <p class="intro">DJ crossover ecuatoriano para todo tipo de eventos. Sesiones, mezclas y animación para crear el ambiente perfecto: desde una fiesta privada hasta una noche de discoteca.</p>
+  <div class="grid">
+    <article class="tile"><h3>🎧 Experiencia musical</h3><p>Una selección musical adaptada al público y al ambiente de cada celebración.</p></article>
+    <article class="tile"><h3>🎤 Animación</h3><p>Ritmo, energía y conexión con el público durante todo el evento.</p></article>
+    <article class="tile"><h3>🇪🇨 Sello crossover</h3><p>Sonidos y estilos para que nadie se quede fuera de la pista.</p></article>
+  </div>
+</section>
+
+<section id="estilos">
+  <h2 class="section-title">Estilos <span class="gold">musicales</span></h2>
+  <p class="intro">Una pista, muchos ritmos. La sesión se adapta a lo que pide tu fiesta.</p>
+  <div class="grid">
+    <div class="tile"><h3>Salsa</h3><p>Clásicos, salsa romántica y sabor para bailar.</p></div>
+    <div class="tile"><h3>Bachata</h3><p>Romántica, moderna y para disfrutar en pareja.</p></div>
+    <div class="tile"><h3>Merengue</h3><p>Ritmo y energía para levantar la fiesta.</p></div>
+    <div class="tile"><h3>Reggaetón & urbano</h3><p>Éxitos actuales y sonidos urbanos.</p></div>
+    <div class="tile"><h3>Pop & comercial</h3><p>Temas conocidos para todos los públicos.</p></div>
+    <div class="tile"><h3>Crossover</h3><p>Mezclas variadas para mantener la pista activa.</p></div>
+    <div class="tile"><h3>🇪🇨 Chicha ecuatoriana 🇪🇨</h3><p>Sonidos populares y tradicionales de Ecuador.</p></div>
+    <div class="tile"><h3>Cumbia</h3><p>Cumbia ecuatoriana, colombiana y latina.</p></div>
+    <div class="tile"><h3>Vallenato</h3><p>Éxitos románticos y tropicales.</p></div>
+    <div class="tile"><h3>Electrónica</h3><p>House, dance y sonidos electrónicos.</p></div>
+    <div class="tile"><h3>Pop latino</h3><p>Éxitos latinos para cantar y bailar.</p></div>
+    <div class="tile"><h3>Música variada</h3><p>Una selección para todos los públicos y celebraciones.</p></div>
+  </div>
+</section>
+
+<section class="banner" id="eventos">
+  <div>
+    <h2 class="section-title">Tus eventos, <span class="gold">a otro nivel</span></h2>
+    <p class="intro">Aquí encontrarás fotos, vídeos, flyers y fechas de próximas actuaciones de DJ JHONNY y DJ DC9.</p>
+    <a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">VER INSTAGRAM</a>
+  </div>
+</section>
+
+<section class="video-section" id="videos">
+  <h2>🎧 DJ JHONNY EN VIVO 🇪🇨</h2>
+  <p class="intro">Mis sesiones, mezclas y actuaciones. Próximamente organizadas por estilos musicales.</p>
+  <div class="video-grid">
+    <iframe src="https://www.instagram.com/reel/DevLon7IwMV/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 1"></iframe>
+    <iframe src="https://www.instagram.com/reel/DdyzlGwOGUi/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 2"></iframe>
+    <iframe src="https://www.instagram.com/reel/Ddfd4I1o78D/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 3"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dc_YdXWskue/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 4"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dc7_oHcuujZ/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 5"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dc3lRNMsxCo/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 6"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dcrf8ZNOlfV/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 7"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dcrfk9nOfQt/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 8"></iframe>
+    <iframe src="https://www.instagram.com/reel/DcM7vDBC1Tt/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 9"></iframe>
+    <iframe src="https://www.instagram.com/reel/DcM7IOhCDnG/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 10"></iframe>
+    <iframe src="https://www.instagram.com/reel/DbwzwmIoCy3/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 11"></iframe>
+    <iframe src="https://www.instagram.com/reel/Dbsu4N2MKKb/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 12"></iframe>
+    <iframe src="https://www.instagram.com/reel/DbThfw4uHdc/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 13"></iframe>
+    <iframe src="https://www.instagram.com/reel/DaX6C40MLHY/embed" loading="lazy" allowfullscreen title="DJ JHONNY Reel 14"></iframe>
+  </div>
+</section>
+
+<section class="soundcloud-section" id="soundcloud">
+  <h2 class="section-title">🎧 DJ JHONNY <span class="gold">MUSIC EXPERIENCE</span></h2>
+  <p class="intro">Escucha mis sesiones y mezclas directamente aquí, sin salir de la web. 🇪🇨</p>
+  <div class="music-tags" aria-label="Estilos musicales">
+    <span>Salsa extended</span><span>Bachata</span><span>Merengue</span>
+    <span>Cumbia y chicha</span><span>Reguetón</span><span>Vallenato</span>
+    <span>Electrónica</span><span>Remixes</span><span>Open shows</span>
+    <span>Sesiones crossover</span><span>Música variada</span>
+  </div>
+  <div class="soundcloud-player">
+    <iframe
+      width="100%" height="166"
+      scrolling="no" frameborder="0"
+      allow="autoplay"
+      loading="eager"
+      src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fkuday-jhon%2Fmix-1-1-latin&color=%23a855f7&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"
+      title="DJ JHONNY - MIX 1-1 LATIN">
+    </iframe>
+  </div>
+  <p class="music-note">Pulsa el botón de reproducción ▶ dentro del reproductor para escuchar aquí. No pulses el logotipo ni el título de SoundCloud, porque esos elementos abren su página externa. Si el botón de reproducción también te redirige, revisaremos si esta pista permite la inserción desde la configuración de SoundCloud.</p>
+  <p class="music-note">Los reproductores funcionan dentro de esta página. Para completar la selección de extended, remixes y open shows de cada estilo, iremos añadiendo tus sesiones y pistas de SoundCloud que permitan inserción.</p>
+</section>
+
+<section id="contacto" class="contact">
+  <h2 class="section-title">¿Preparamos <span class="gold">tu fiesta?</span></h2>
+  <p class="intro">Consulta disponibilidad y pide presupuesto sin compromiso.</p>
+  <a href="tel:+34678760745">📞 678 760 745</a>
+  <a href="mailto:Jhonnytipanluisa@gmail.com">✉️ Jhonnytipanluisa@gmail.com</a>
+  <a class="btn" href="https://wa.me/34678760745?text=Hola%20DJ%20Jhonny%2C%20quiero%20informaci%C3%B3n%20para%20un%20evento." target="_blank" rel="noopener">ESCRÍBEME POR WHATSAPP</a>
+</section>
+
+<footer>© <span id="year"></span> DJ JHONNY · DJ DC9 · Todos los derechos reservados</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
